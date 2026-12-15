@@ -1,0 +1,30 @@
+{
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "format": "jpeg",
+  "maxBytes": 262144,
+  "shots": [
+    {
+      "name": "1-play.jpg",
+      "query": "?shot=play&seed=7",
+      "description": "Cover: Observatory Dome mid-action with 3 found differences ringed on both panels, 4 REMAIN counter, Echo Lens 1-2-3 causal chain & clue sigil lit at combo x3, 2x magnifier inset open, and difference-type legend."
+    },
+    {
+      "name": "2-atlas.jpg",
+      "query": "?shot=atlas&seed=7",
+      "description": "Atlas Map room selector showing all 8 rooms with names, stars, difference counts, and locked/unlocked campaign states."
+    },
+    {
+      "name": "3-greenhouse.jpg",
+      "query": "?shot=greenhouse&seed=7",
+      "description": "Greenhouse Vault mid-play with 2 found differences and 5 remaining, demonstrating visually distinct procedural room art."
+    },
+    {
+      "name": "4-start.jpg",
+      "query": "?shot=start&seed=7",
+      "description": "Title screen with twin-panel cartography preview art, Echo Lens causal diagram, and Start / How to Play actions."
+    }
+  ]
+}
